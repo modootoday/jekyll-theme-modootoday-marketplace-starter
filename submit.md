@@ -1,14 +1,32 @@
 ---
 title: Submit a listing
-description: How to send a plugin or a skill to Example Market, what a listing needs, and how long a review takes before it appears.
+description: How to send a plugin or a skill to Example Market, the categories it can go in and the fields a record needs, each list with a filter.
+sections: [steps, {name: categories, filter: true}, {name: fields, filter: {facet: 2}}]
 ---
 # Submit a listing
+
+Anyone can list a plugin or a skill. A listing is one record and one pull request.
+
+## Steps
 
 1. Put the plugin or skill in a public repository with a license and a README.
 2. Add a record to `_data/plugins.json` or `_data/skills.json` with its name, summary, category, publisher and tags.
 3. Open a pull request. A reviewer reads it against the [listing policy](/policy/) within a week.
 
-## What a record holds
+## Categories
+
+Type a word to find the category that fits.
+
+- **Reading**: helps a reader find and follow a page
+- **Publishing**: dates, changelogs and release notes
+- **Sharing**: feeds, newsletters and links out
+- **Maintenance**: broken links and other upkeep
+- **Accessibility**: text alternatives, contrast and structure
+- **Writing**: style, length and plain words
+
+## Fields
+
+Pick whether a field is required, or type its name.
 
 | Field | Required | Example |
 |---|---|---|
