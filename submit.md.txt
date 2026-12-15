@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: submit.md
+permalink: /submit/index.md
+---

@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "lantern",
+    "name": "Lantern",
+    "summary": "Highlights the section a reader came to from a search result.",
+    "category": "Reading",
+    "publisher": "Example Works",
+    "version": "2.1.0",
+    "tags": [
+      "search",
+      "navigation"
+    ],
+    "readme": "Lantern highlights the section a reader came to from a search result.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "ledger",
+    "name": "Ledger",
+    "summary": "Keeps a changelog page from the release notes in your repository.",
+    "category": "Publishing",
+    "publisher": "Ada Kim",
+    "version": "1.4.2",
+    "tags": [
+      "changelog",
+      "releases"
+    ],
+    "readme": "Ledger keeps a changelog page from the release notes in your repository.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "compass",
+    "name": "Compass",
+    "summary": "Adds a table of contents that follows the reader down a long page.",
+    "category": "Reading",
+    "publisher": "Example Works",
+    "version": "3.0.1",
+    "tags": [
+      "navigation"
+    ],
+    "readme": "Compass adds a table of contents that follows the reader down a long page.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "stamp",
+    "name": "Stamp",
+    "summary": "Writes the date a page last changed from its history.",
+    "category": "Publishing",
+    "publisher": "Ben Ito",
+    "version": "0.9.0",
+    "tags": [
+      "dates"
+    ],
+    "readme": "Stamp writes the date a page last changed from its history.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "relay",
+    "name": "Relay",
+    "summary": "Sends a new post to a feed reader and a newsletter at once.",
+    "category": "Sharing",
+    "publisher": "Northwind Labs",
+    "version": "1.2.0",
+    "tags": [
+      "feeds",
+      "email"
+    ],
+    "readme": "Relay sends a new post to a feed reader and a newsletter at once.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "gauge",
+    "name": "Gauge",
+    "summary": "Counts the reading time of a page and shows it under the title.",
+    "category": "Reading",
+    "publisher": "Ada Kim",
+    "version": "1.0.3",
+    "tags": [
+      "reading time"
+    ],
+    "readme": "Gauge counts the reading time of a page and shows it under the title.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  }
+]

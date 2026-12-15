@@ -1,0 +1,20 @@
+title: Example Market
+description: A neutral example marketplace for jekyll-theme-modootoday, with plugins and skills to browse, publishers and a policy.
+lang: en
+remote_theme: modootoday/jekyll-theme-modootoday@v1.9.0
+plugins: [jekyll-remote-theme]
+markdown: kramdown
+sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
+kramdown: {input: GFM, syntax_highlighter: rouge}
+permalink: pretty
+exclude: [Gemfile, Gemfile.lock, README.md]
+modootoday:
+  # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
+  favicon: brand
+  csp: strict
+  # One page per record of _data/plugins.json and _data/skills.json, written by: modootoday-stubs . --records --write
+  records:
+    plugins: {title: name, description: summary, facts: [category, publisher, version, tags], body: readme}
+    skills: {title: name, description: summary, facts: [category, publisher, tags], body: readme}
+defaults:
+  - {scope: {path: ""}, values: {layout: doc, pagination: false}}

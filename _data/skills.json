@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "tidy-links",
+    "name": "Tidy links",
+    "summary": "Finds links that point nowhere and suggests where they should go.",
+    "category": "Maintenance",
+    "publisher": "Northwind Labs",
+    "tags": [
+      "links"
+    ],
+    "readme": "Tidy links finds links that point nowhere and suggests where they should go.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "alt-text",
+    "name": "Alt text review",
+    "summary": "Lists every picture without a text alternative and drafts one.",
+    "category": "Accessibility",
+    "publisher": "Ben Ito",
+    "tags": [
+      "images",
+      "accessibility"
+    ],
+    "readme": "Alt text review lists every picture without a text alternative and drafts one.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "release-notes",
+    "name": "Release notes",
+    "summary": "Turns merged changes into release notes a reader can follow.",
+    "category": "Publishing",
+    "publisher": "Example Works",
+    "tags": [
+      "releases"
+    ],
+    "readme": "Release notes turns merged changes into release notes a reader can follow.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  },
+  {
+    "slug": "plain-words",
+    "name": "Plain words",
+    "summary": "Marks long sentences and rare words and offers a shorter way to say them.",
+    "category": "Writing",
+    "publisher": "Ada Kim",
+    "tags": [
+      "style"
+    ],
+    "readme": "Plain words marks long sentences and rare words and offers a shorter way to say them.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+  }
+]

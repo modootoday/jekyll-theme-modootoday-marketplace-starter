@@ -1,0 +1,13 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Browse
+    items:
+      - {title: Plugins, url: /plugins/}
+      - {title: Skills, url: /skills/}
+      - {title: Publishers, url: /publishers/}
+  - title: Publish
+    items:
+      - {title: Submit a listing, url: /submit/}
+      - {title: Listing policy, url: /policy/}
+      - {title: Catalog JSON, url: /api/catalog.json}
+copyright: © Example Market

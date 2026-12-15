@@ -1,0 +1,13 @@
+# The live demo's settings. Only the Pages workflow of modootoday/jekyll-theme-modootoday-marketplace-starter
+# layers this file over _config.yml, so a repository created from this template, or a fork, builds without it.
+# You may delete it.
+# The demo's own address: the classic builder takes it from the Pages API, which can answer with a wrong base path.
+url: https://modootoday.github.io
+baseurl: /jekyll-theme-modootoday-marketplace-starter
+modootoday:
+  showcase:
+    enabled: true
+    style: bar
+    starter: marketplace
+    docs_url: https://modootoday.github.io/jekyll-theme-modootoday/
+    use_url: https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter/generate
