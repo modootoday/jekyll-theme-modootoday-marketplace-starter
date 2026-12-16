@@ -8,7 +8,7 @@
     "tags": [
       "links"
     ],
-    "readme": "Tidy links finds links that point nowhere and suggests where they should go.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Tidy links](https://example.com/skills/tidy-links/)"
   },
   {
     "slug": "alt-text",
@@ -20,7 +20,7 @@
       "images",
       "accessibility"
     ],
-    "readme": "Alt text review lists every picture without a text alternative and drafts one.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Alt text review](https://example.com/skills/alt-text/)"
   },
   {
     "slug": "release-notes",
@@ -31,7 +31,7 @@
     "tags": [
       "releases"
     ],
-    "readme": "Release notes turns merged changes into release notes a reader can follow.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Release notes](https://example.com/skills/release-notes/)"
   },
   {
     "slug": "plain-words",
@@ -42,6 +42,6 @@
     "tags": [
       "style"
     ],
-    "readme": "Plain words marks long sentences and rare words and offers a shorter way to say them.\n\n## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the skill to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Plain words](https://example.com/skills/plain-words/)"
   }
 ]

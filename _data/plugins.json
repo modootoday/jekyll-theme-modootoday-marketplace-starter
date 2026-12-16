@@ -10,7 +10,7 @@
       "search",
       "navigation"
     ],
-    "readme": "Lantern highlights the section a reader came to from a search result.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Lantern](https://example.com/plugins/lantern/)"
   },
   {
     "slug": "ledger",
@@ -23,7 +23,7 @@
       "changelog",
       "releases"
     ],
-    "readme": "Ledger keeps a changelog page from the release notes in your repository.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Ledger](https://example.com/plugins/ledger/)"
   },
   {
     "slug": "compass",
@@ -35,7 +35,7 @@
     "tags": [
       "navigation"
     ],
-    "readme": "Compass adds a table of contents that follows the reader down a long page.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Compass](https://example.com/plugins/compass/)"
   },
   {
     "slug": "stamp",
@@ -47,7 +47,7 @@
     "tags": [
       "dates"
     ],
-    "readme": "Stamp writes the date a page last changed from its history.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Stamp](https://example.com/plugins/stamp/)"
   },
   {
     "slug": "relay",
@@ -60,7 +60,7 @@
       "feeds",
       "email"
     ],
-    "readme": "Relay sends a new post to a feed reader and a newsletter at once.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Relay](https://example.com/plugins/relay/)"
   },
   {
     "slug": "gauge",
@@ -72,6 +72,6 @@
     "tags": [
       "reading time"
     ],
-    "readme": "Gauge counts the reading time of a page and shows it under the title.\n\n## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license."
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Gauge](https://example.com/plugins/gauge/)"
   }
 ]
