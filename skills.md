@@ -1,6 +1,6 @@
 ---
 title: Skills
-description: Four skills from _data/skills.json, each with its own page. Pick a category or type a word to narrow the list.
+description: Four skills for static websites, each with its own page. Pick a category or type a word to narrow the list.
 layout: integrations
 records: skills
 filter_text: true

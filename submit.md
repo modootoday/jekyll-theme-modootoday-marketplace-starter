@@ -1,7 +1,7 @@
 ---
 title: Submit a listing
 description: How to send a plugin or a skill to Example Market, the categories it can go in and the fields a record needs, each list with a filter.
-sections: [steps, {name: categories, filter: true}, {name: fields, filter: {facet: 2}}]
+sections: [steps, {name: categories, filter: true}, {name: fields, filter: {facet: 2}}, {c: cta, name: send}]
 ---
 # Submit a listing
 
@@ -37,3 +37,9 @@ Pick whether a field is required, or type its name.
 | `publisher` | yes | Example Works |
 | `version` | plugins only | 2.1.0 |
 | `tags` | no | `[search, navigation]` |
+
+## Ready to send it?
+
+One record and one pull request is all it takes.
+
+[Open a pull request](https://example.com/market/pulls/new)
