@@ -13,6 +13,8 @@ modootoday:
   preset: product
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # The share image link previews show when a page sets none (1200x630).
+  og_image: {path: /assets/images/og.webp, alt: "Example Market, a marketplace of plugins and skills", width: 1200, height: 630}
   csp: strict
   # One page per record of _data/plugins.json and _data/skills.json, written by: modootoday-stubs . --records --write
   records:
