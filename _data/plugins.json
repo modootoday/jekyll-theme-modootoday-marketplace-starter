@@ -10,7 +10,9 @@
       "search",
       "navigation"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Lantern](https://example.com/plugins/lantern/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/lantern/"
   },
   {
     "slug": "ledger",
@@ -23,7 +25,9 @@
       "changelog",
       "releases"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Ledger](https://example.com/plugins/ledger/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/ledger/"
   },
   {
     "slug": "compass",
@@ -35,7 +39,9 @@
     "tags": [
       "navigation"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Compass](https://example.com/plugins/compass/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/compass/"
   },
   {
     "slug": "stamp",
@@ -47,7 +53,9 @@
     "tags": [
       "dates"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Stamp](https://example.com/plugins/stamp/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/stamp/"
   },
   {
     "slug": "relay",
@@ -60,7 +68,9 @@
       "feeds",
       "email"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Relay](https://example.com/plugins/relay/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/relay/"
   },
   {
     "slug": "gauge",
@@ -72,6 +82,8 @@
     "tags": [
       "reading time"
     ],
-    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.\n\n[See the source of Gauge](https://example.com/plugins/gauge/)"
+    "readme": "## Use\n\nAdd the plugin to your site and build it again. Nothing else changes.\n\n- Works without JavaScript turned on.\n- Free to use under the MIT license.",
+    "publisher_url": "/publishers/",
+    "source": "https://example.com/plugins/gauge/"
   }
 ]
