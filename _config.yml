@@ -22,3 +22,4 @@ modootoday:
     skills: {title: name, description: summary, facts: [category, publisher, tags], body: readme}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
+  - {scope: {path: "plugins"}, values: {schema: {type: SoftwareApplication}, app_category: DeveloperApplication, price: 0, currency: USD}}
