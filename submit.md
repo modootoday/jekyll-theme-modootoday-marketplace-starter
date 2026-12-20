@@ -10,7 +10,7 @@ Anyone can list a plugin or a skill. A listing is one record and one pull reques
 ## Steps
 
 1. Put the plugin or skill in a public repository with a license and a README.
-2. Add a record to `_data/plugins.json` or `_data/skills.json` with its name, summary, category, publisher and tags.
+2. Add a plugin or skill under `_marketplace/` and rebuild `_data/agent_marketplace.json` with `modootoday-marketplace . --write`.
 3. Open a pull request. A reviewer reads it against the [listing policy](/policy/) within a week.
 
 ## Categories

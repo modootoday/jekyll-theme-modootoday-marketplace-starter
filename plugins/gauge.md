@@ -1,9 +1,10 @@
 ---
 layout: detail
-title: "Gauge"
+title: "gauge"
 description: "Counts the reading time of a page and shows it under the title."
 permalink: /plugins/gauge/
 record: plugins/gauge
-record_index: 5
+record_index: 1
+marketplace_plugin: gauge
 twin: false
 ---
