@@ -1,0 +1,76 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Northwind Labs"
+  },
+  "category": "sharing",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": [
+      "tidy-links"
+    ]
+  },
+  "description": "Sends a new post to a feed reader and a newsletter at once.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/relay.json",
+  "files": [
+    {
+      "bytes": 192,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "37cfc76f4605d5dba6017691aeb68a652ba85a06574b644e0f36764962c038a5"
+    },
+    {
+      "bytes": 224,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "328b3bf3c2a69da990050dfaf4179582c6ef92bc84f7abdc3bb2ef8ce1b51e56"
+    },
+    {
+      "bytes": 400,
+      "mode": "0644",
+      "path": "skills/tidy-links/SKILL.md",
+      "sha256": "01cb67a2552737dd0323f1c851b8efba505c5f0b8e8396c8407507d602839995"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install relay@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+        "text": "Install the \"relay\" plugin, version 1.2.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install relay@example-market-pages\nThe plugin archive sha256 is 7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "relay",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 1188,
+      "sha256": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/relay/1.2.0/relay.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/relay/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "feeds",
+    "email"
+  ],
+  "version": "1.2.0"
+}

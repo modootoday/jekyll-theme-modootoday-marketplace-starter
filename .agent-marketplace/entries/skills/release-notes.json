@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "description": "Turns merged changes into release notes a reader can follow.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/skills/release-notes.json",
+  "files": [
+    {
+      "bytes": 394,
+      "mode": "0644",
+      "path": "SKILL.md",
+      "sha256": "cee8b72def413de376ecb0e3f033b9c9645f6b3c98350c21d3c755b1e5fedc71"
+    }
+  ],
+  "install": {
+    "prompts": {
+      "agent-skills": {
+        "commands": [
+          "npx skills add https://example.com"
+        ],
+        "host": "agent-skills",
+        "requiresApproval": false,
+        "sha256": "78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+        "text": "Install the \"release-notes\" skill, version 3.0.1, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"release-notes\".\nThe skill archive sha256 is 78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "skill",
+  "license": "MIT",
+  "name": "release-notes",
+  "packages": {
+    "claudeAiUpload": {
+      "bytes": 536,
+      "sha256": "5e4161ebc54d0f7e895c5d7c8c5255caf97fb5cdb198a9fd43829aa520827b00",
+      "url": "https://example.com/.agent-marketplace/dist/skills/release-notes/3.0.1/release-notes.claude-ai.zip"
+    },
+    "skillArchive": {
+      "bytes": 508,
+      "sha256": "78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+      "url": "https://example.com/.well-known/agent-skills/release-notes/3.0.1/release-notes.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/compass/skills/release-notes/",
+  "plugin": "compass",
+  "specVersion": "0.1.0-draft",
+  "version": "3.0.1"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "gauge",
+  "version": "1.0.3",
+  "description": "Counts the reading time of a page and shows it under the title.",
+  "license": "MIT",
+  "author": {
+    "name": "Ada Kim"
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/catalog.schema.json",
+  "entryPoints": {
+    "agentSkillsIndex": "https://example.com/.well-known/agent-skills/index.json",
+    "aiCatalog": "https://example.com/.well-known/ai-catalog.json",
+    "catalog": "https://example.com/.agent-marketplace/catalog.json",
+    "claudeMarketplace": "https://example.com/.claude-plugin/marketplace.json",
+    "llmsTxt": "https://example.com/llms.txt",
+    "sha256sums": "https://example.com/.agent-marketplace/SHA256SUMS"
+  },
+  "external": [],
+  "generator": {
+    "name": "jekyll-theme-modootoday",
+    "version": "1.14.0"
+  },
+  "marketplace": {
+    "description": "Example plugins and skills for static websites, packaged to Static Agent Marketplace 0.1.0-draft.",
+    "name": "example-market",
+    "owner": {
+      "name": "Example Market",
+      "url": "https://example.com"
+    },
+    "url": "https://example.com/"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Example Works"
+      },
+      "category": "reading",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": [
+          "release-notes"
+        ]
+      },
+      "description": "Adds a table of contents that follows the reader down a long page.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/compass.json",
+      "files": [
+        {
+          "bytes": 200,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "3e69742c9aa23446125b6ac5a3921aab78337c8f4e381255b8dcc94bda5de1fe"
+        },
+        {
+          "bytes": 233,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "df2f37fdcd5272f8f26b0f3bb4e84f4cfcfc557a4645c5b43f55ec5e928dabd4"
+        },
+        {
+          "bytes": 394,
+          "mode": "0644",
+          "path": "skills/release-notes/SKILL.md",
+          "sha256": "cee8b72def413de376ecb0e3f033b9c9645f6b3c98350c21d3c755b1e5fedc71"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install compass@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+            "text": "Install the \"compass\" plugin, version 3.0.1, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install compass@example-market-pages\nThe plugin archive sha256 is 5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "compass",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 1205,
+          "sha256": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/compass/3.0.1/compass.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/compass/",
+      "tags": [
+        "navigation"
+      ],
+      "version": "3.0.1"
+    },
+    {
+      "author": {
+        "name": "Ada Kim"
+      },
+      "category": "reading",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": []
+      },
+      "description": "Counts the reading time of a page and shows it under the title.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/gauge.json",
+      "files": [
+        {
+          "bytes": 189,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "9120c79ad7b016f922eea6bc8de63942ec83de3522c84c6734af9e9b391596c4"
+        },
+        {
+          "bytes": 228,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "f464004eb351dd522d713a4e93d9d4773419b1d34b2e8e747aa46fd25f94d7e2"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install gauge@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+            "text": "Install the \"gauge\" plugin, version 1.0.3, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install gauge@example-market-pages\nThe plugin archive sha256 is 5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "gauge",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 661,
+          "sha256": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/gauge/1.0.3/gauge.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/gauge/",
+      "tags": [
+        "reading-time"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "author": {
+        "name": "Example Works"
+      },
+      "category": "reading",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": []
+      },
+      "description": "Highlights the section a reader came to from a search result.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/lantern.json",
+      "files": [
+        {
+          "bytes": 195,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "304a4b2ef42f1116d80616c6cb079b7fa4ea672795b04b56038a016e07c3f3c8"
+        },
+        {
+          "bytes": 228,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "573dbb0bb2fb72cafbf5bdcfe76a020641c28de18007e718d8c2ab67e0712629"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install lantern@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+            "text": "Install the \"lantern\" plugin, version 2.1.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install lantern@example-market-pages\nThe plugin archive sha256 is 64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "lantern",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 667,
+          "sha256": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/lantern/2.1.0/lantern.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/lantern/",
+      "tags": [
+        "search",
+        "navigation"
+      ],
+      "version": "2.1.0"
+    },
+    {
+      "author": {
+        "name": "Ada Kim"
+      },
+      "category": "publishing",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": [
+          "plain-words"
+        ]
+      },
+      "description": "Keeps a changelog page from the release notes in your repository.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/ledger.json",
+      "files": [
+        {
+          "bytes": 192,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "0fa2ca8dc82152f6f15cb9325a0e49d076a147b47d09408c31c4beceba10b182"
+        },
+        {
+          "bytes": 231,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "216601de05a537bf5274ef0267d8fcd2f4f1ef8b157ec2f8585cf2aed1f6417d"
+        },
+        {
+          "bytes": 382,
+          "mode": "0644",
+          "path": "skills/plain-words/SKILL.md",
+          "sha256": "dd8d9a9c2d4a169e9d7d285dd2f2e6b1df41a5116e1eaeac18a3e01d798b5f9c"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install ledger@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+            "text": "Install the \"ledger\" plugin, version 1.4.2, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install ledger@example-market-pages\nThe plugin archive sha256 is aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "ledger",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 1179,
+          "sha256": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/ledger/1.4.2/ledger.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/ledger/",
+      "tags": [
+        "changelog",
+        "releases"
+      ],
+      "version": "1.4.2"
+    },
+    {
+      "author": {
+        "name": "Northwind Labs"
+      },
+      "category": "sharing",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": [
+          "tidy-links"
+        ]
+      },
+      "description": "Sends a new post to a feed reader and a newsletter at once.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/relay.json",
+      "files": [
+        {
+          "bytes": 192,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "37cfc76f4605d5dba6017691aeb68a652ba85a06574b644e0f36764962c038a5"
+        },
+        {
+          "bytes": 224,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "328b3bf3c2a69da990050dfaf4179582c6ef92bc84f7abdc3bb2ef8ce1b51e56"
+        },
+        {
+          "bytes": 400,
+          "mode": "0644",
+          "path": "skills/tidy-links/SKILL.md",
+          "sha256": "01cb67a2552737dd0323f1c851b8efba505c5f0b8e8396c8407507d602839995"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install relay@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+            "text": "Install the \"relay\" plugin, version 1.2.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install relay@example-market-pages\nThe plugin archive sha256 is 7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "relay",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 1188,
+          "sha256": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/relay/1.2.0/relay.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/relay/",
+      "tags": [
+        "feeds",
+        "email"
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "author": {
+        "name": "Ben Ito"
+      },
+      "category": "publishing",
+      "components": {
+        "agents": [],
+        "commands": [],
+        "hooks": [],
+        "mcpServers": [],
+        "skills": [
+          "alt-text"
+        ]
+      },
+      "description": "Writes the date a page last changed from its history.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/stamp.json",
+      "files": [
+        {
+          "bytes": 179,
+          "mode": "0644",
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "8f9a11a2516b2b08b3408525d6610688c03fb71cb2e7b81e7d2e4e73572d9793"
+        },
+        {
+          "bytes": 218,
+          "mode": "0644",
+          "path": "README.md",
+          "sha256": "158633afcf20f87f22506d275c92608f87364db351b067bc00af34ac04128702"
+        },
+        {
+          "bytes": 397,
+          "mode": "0644",
+          "path": "skills/alt-text/SKILL.md",
+          "sha256": "ebdf40bc1e4e206a851b87a77e3cb27a4fbf708fea1de52ecd0fdb4106dcf9af"
+        }
+      ],
+      "hosts": {
+        "antigravity": "native",
+        "claude": "native",
+        "codex": "native",
+        "gemini": "native",
+        "grok": "native"
+      },
+      "install": {
+        "prompts": {
+          "claude": {
+            "commands": [
+              "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+              "/plugin install stamp@example-market-pages"
+            ],
+            "host": "claude",
+            "requiresApproval": false,
+            "sha256": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+            "text": "Install the \"stamp\" plugin, version 0.9.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install stamp@example-market-pages\nThe plugin archive sha256 is c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "stamp",
+      "packages": {
+        "claudeArchive": {
+          "bytes": 1162,
+          "sha256": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+          "url": "https://example.com/.agent-marketplace/dist/plugins/stamp/0.9.0/stamp.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/stamp/",
+      "tags": [
+        "dates"
+      ],
+      "version": "0.9.0"
+    }
+  ],
+  "skills": [
+    {
+      "description": "Lists every picture without a text alternative and drafts one.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/skills/alt-text.json",
+      "files": [
+        {
+          "bytes": 397,
+          "mode": "0644",
+          "path": "SKILL.md",
+          "sha256": "ebdf40bc1e4e206a851b87a77e3cb27a4fbf708fea1de52ecd0fdb4106dcf9af"
+        }
+      ],
+      "install": {
+        "prompts": {
+          "agent-skills": {
+            "commands": [
+              "npx skills add https://example.com"
+            ],
+            "host": "agent-skills",
+            "requiresApproval": false,
+            "sha256": "f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+            "text": "Install the \"alt-text\" skill, version 0.9.0, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"alt-text\".\nThe skill archive sha256 is f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "alt-text",
+      "packages": {
+        "claudeAiUpload": {
+          "bytes": 529,
+          "sha256": "0fab0108a1ed56e4e968ba01b392fb83ee7c2921b4c2b7cc7645972641e5966e",
+          "url": "https://example.com/.agent-marketplace/dist/skills/alt-text/0.9.0/alt-text.claude-ai.zip"
+        },
+        "skillArchive": {
+          "bytes": 511,
+          "sha256": "f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+          "url": "https://example.com/.well-known/agent-skills/alt-text/0.9.0/alt-text.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/stamp/skills/alt-text/",
+      "plugin": "stamp",
+      "version": "0.9.0"
+    },
+    {
+      "description": "Marks long sentences and rare words and offers a shorter way to say them.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/skills/plain-words.json",
+      "files": [
+        {
+          "bytes": 382,
+          "mode": "0644",
+          "path": "SKILL.md",
+          "sha256": "dd8d9a9c2d4a169e9d7d285dd2f2e6b1df41a5116e1eaeac18a3e01d798b5f9c"
+        }
+      ],
+      "install": {
+        "prompts": {
+          "agent-skills": {
+            "commands": [
+              "npx skills add https://example.com"
+            ],
+            "host": "agent-skills",
+            "requiresApproval": false,
+            "sha256": "ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+            "text": "Install the \"plain-words\" skill, version 1.4.2, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"plain-words\".\nThe skill archive sha256 is ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "plain-words",
+      "packages": {
+        "claudeAiUpload": {
+          "bytes": 520,
+          "sha256": "b7dc4c675d7bbd2a9706e2c17c71b4483464319e53fcc03d91ed62ef357c2be4",
+          "url": "https://example.com/.agent-marketplace/dist/skills/plain-words/1.4.2/plain-words.claude-ai.zip"
+        },
+        "skillArchive": {
+          "bytes": 496,
+          "sha256": "ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+          "url": "https://example.com/.well-known/agent-skills/plain-words/1.4.2/plain-words.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/ledger/skills/plain-words/",
+      "plugin": "ledger",
+      "version": "1.4.2"
+    },
+    {
+      "description": "Turns merged changes into release notes a reader can follow.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/skills/release-notes.json",
+      "files": [
+        {
+          "bytes": 394,
+          "mode": "0644",
+          "path": "SKILL.md",
+          "sha256": "cee8b72def413de376ecb0e3f033b9c9645f6b3c98350c21d3c755b1e5fedc71"
+        }
+      ],
+      "install": {
+        "prompts": {
+          "agent-skills": {
+            "commands": [
+              "npx skills add https://example.com"
+            ],
+            "host": "agent-skills",
+            "requiresApproval": false,
+            "sha256": "78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+            "text": "Install the \"release-notes\" skill, version 3.0.1, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"release-notes\".\nThe skill archive sha256 is 78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "release-notes",
+      "packages": {
+        "claudeAiUpload": {
+          "bytes": 536,
+          "sha256": "5e4161ebc54d0f7e895c5d7c8c5255caf97fb5cdb198a9fd43829aa520827b00",
+          "url": "https://example.com/.agent-marketplace/dist/skills/release-notes/3.0.1/release-notes.claude-ai.zip"
+        },
+        "skillArchive": {
+          "bytes": 508,
+          "sha256": "78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+          "url": "https://example.com/.well-known/agent-skills/release-notes/3.0.1/release-notes.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/compass/skills/release-notes/",
+      "plugin": "compass",
+      "version": "3.0.1"
+    },
+    {
+      "description": "Finds links that point nowhere and suggests where they should go.",
+      "entryUrl": "https://example.com/.agent-marketplace/entries/skills/tidy-links.json",
+      "files": [
+        {
+          "bytes": 400,
+          "mode": "0644",
+          "path": "SKILL.md",
+          "sha256": "01cb67a2552737dd0323f1c851b8efba505c5f0b8e8396c8407507d602839995"
+        }
+      ],
+      "install": {
+        "prompts": {
+          "agent-skills": {
+            "commands": [
+              "npx skills add https://example.com"
+            ],
+            "host": "agent-skills",
+            "requiresApproval": false,
+            "sha256": "50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+            "text": "Install the \"tidy-links\" skill, version 1.2.0, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"tidy-links\".\nThe skill archive sha256 is 50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+          }
+        }
+      },
+      "license": "MIT",
+      "name": "tidy-links",
+      "packages": {
+        "claudeAiUpload": {
+          "bytes": 536,
+          "sha256": "ef2c76c96444790b7bc19c828575cea79031438ad81481b1c839e3e00d5a7128",
+          "url": "https://example.com/.agent-marketplace/dist/skills/tidy-links/1.2.0/tidy-links.claude-ai.zip"
+        },
+        "skillArchive": {
+          "bytes": 514,
+          "sha256": "50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+          "url": "https://example.com/.well-known/agent-skills/tidy-links/1.2.0/tidy-links.zip"
+        }
+      },
+      "pageUrl": "https://example.com/plugins/relay/skills/tidy-links/",
+      "plugin": "relay",
+      "version": "1.2.0"
+    }
+  ],
+  "specVersion": "0.1.0-draft"
+}

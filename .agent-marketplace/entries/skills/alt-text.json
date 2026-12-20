@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "description": "Lists every picture without a text alternative and drafts one.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/skills/alt-text.json",
+  "files": [
+    {
+      "bytes": 397,
+      "mode": "0644",
+      "path": "SKILL.md",
+      "sha256": "ebdf40bc1e4e206a851b87a77e3cb27a4fbf708fea1de52ecd0fdb4106dcf9af"
+    }
+  ],
+  "install": {
+    "prompts": {
+      "agent-skills": {
+        "commands": [
+          "npx skills add https://example.com"
+        ],
+        "host": "agent-skills",
+        "requiresApproval": false,
+        "sha256": "f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+        "text": "Install the \"alt-text\" skill, version 0.9.0, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"alt-text\".\nThe skill archive sha256 is f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "skill",
+  "license": "MIT",
+  "name": "alt-text",
+  "packages": {
+    "claudeAiUpload": {
+      "bytes": 529,
+      "sha256": "0fab0108a1ed56e4e968ba01b392fb83ee7c2921b4c2b7cc7645972641e5966e",
+      "url": "https://example.com/.agent-marketplace/dist/skills/alt-text/0.9.0/alt-text.claude-ai.zip"
+    },
+    "skillArchive": {
+      "bytes": 511,
+      "sha256": "f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+      "url": "https://example.com/.well-known/agent-skills/alt-text/0.9.0/alt-text.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/stamp/skills/alt-text/",
+  "plugin": "stamp",
+  "specVersion": "0.1.0-draft",
+  "version": "0.9.0"
+}

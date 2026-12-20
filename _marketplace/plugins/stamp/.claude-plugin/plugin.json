@@ -1,0 +1,9 @@
+{
+  "name": "stamp",
+  "version": "0.9.0",
+  "description": "Writes the date a page last changed from its history.",
+  "license": "MIT",
+  "author": {
+    "name": "Ben Ito"
+  }
+}

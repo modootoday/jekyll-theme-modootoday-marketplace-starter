@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "description": "Static Agent Marketplace catalog with versions, files and digests.",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "catalog",
+          "specVersion": "0.1.0-draft"
+        }
+      },
+      "identifier": "urn:air:example.com:catalog:example-market",
+      "type": "application/json",
+      "url": "https://example.com/.agent-marketplace/catalog.json"
+    },
+    {
+      "description": "Claude Code plugin marketplace with archive sources.",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-marketplace"
+        }
+      },
+      "identifier": "urn:air:example.com:claude-marketplace:example-market-pages",
+      "type": "application/json",
+      "url": "https://example.com/.claude-plugin/marketplace.json"
+    },
+    {
+      "description": "Adds a table of contents that follows the reader down a long page.",
+      "digest": "sha256:5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:compass",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/compass/3.0.1/compass.zip",
+      "version": "3.0.1"
+    },
+    {
+      "description": "Counts the reading time of a page and shows it under the title.",
+      "digest": "sha256:5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:gauge",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/gauge/1.0.3/gauge.zip",
+      "version": "1.0.3"
+    },
+    {
+      "description": "Highlights the section a reader came to from a search result.",
+      "digest": "sha256:64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:lantern",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/lantern/2.1.0/lantern.zip",
+      "version": "2.1.0"
+    },
+    {
+      "description": "Keeps a changelog page from the release notes in your repository.",
+      "digest": "sha256:aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:ledger",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/ledger/1.4.2/ledger.zip",
+      "version": "1.4.2"
+    },
+    {
+      "description": "Sends a new post to a feed reader and a newsletter at once.",
+      "digest": "sha256:7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:relay",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/relay/1.2.0/relay.zip",
+      "version": "1.2.0"
+    },
+    {
+      "description": "Writes the date a page last changed from its history.",
+      "digest": "sha256:c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+      "extensions": {
+        "https://static-agent-marketplace.org/extensions/profile": {
+          "role": "claude-plugin-archive"
+        }
+      },
+      "identifier": "urn:air:example.com:plugin:stamp",
+      "type": "application/zip",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/stamp/0.9.0/stamp.zip",
+      "version": "0.9.0"
+    },
+    {
+      "description": "Lists every picture without a text alternative and drafts one.",
+      "digest": "sha256:f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+      "identifier": "urn:air:example.com:skill:alt-text",
+      "type": "application/agent-skills+zip",
+      "url": "https://example.com/.well-known/agent-skills/alt-text/0.9.0/alt-text.zip",
+      "version": "0.9.0"
+    },
+    {
+      "description": "Marks long sentences and rare words and offers a shorter way to say them.",
+      "digest": "sha256:ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+      "identifier": "urn:air:example.com:skill:plain-words",
+      "type": "application/agent-skills+zip",
+      "url": "https://example.com/.well-known/agent-skills/plain-words/1.4.2/plain-words.zip",
+      "version": "1.4.2"
+    },
+    {
+      "description": "Turns merged changes into release notes a reader can follow.",
+      "digest": "sha256:78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+      "identifier": "urn:air:example.com:skill:release-notes",
+      "type": "application/agent-skills+zip",
+      "url": "https://example.com/.well-known/agent-skills/release-notes/3.0.1/release-notes.zip",
+      "version": "3.0.1"
+    },
+    {
+      "description": "Finds links that point nowhere and suggests where they should go.",
+      "digest": "sha256:50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+      "identifier": "urn:air:example.com:skill:tidy-links",
+      "type": "application/agent-skills+zip",
+      "url": "https://example.com/.well-known/agent-skills/tidy-links/1.2.0/tidy-links.zip",
+      "version": "1.2.0"
+    }
+  ],
+  "host": {
+    "displayName": "Example Market"
+  },
+  "specVersion": "1.0"
+}

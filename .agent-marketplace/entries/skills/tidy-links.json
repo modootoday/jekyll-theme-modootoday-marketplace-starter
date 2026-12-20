@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "description": "Finds links that point nowhere and suggests where they should go.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/skills/tidy-links.json",
+  "files": [
+    {
+      "bytes": 400,
+      "mode": "0644",
+      "path": "SKILL.md",
+      "sha256": "01cb67a2552737dd0323f1c851b8efba505c5f0b8e8396c8407507d602839995"
+    }
+  ],
+  "install": {
+    "prompts": {
+      "agent-skills": {
+        "commands": [
+          "npx skills add https://example.com"
+        ],
+        "host": "agent-skills",
+        "requiresApproval": false,
+        "sha256": "50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+        "text": "Install the \"tidy-links\" skill, version 1.2.0, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"tidy-links\".\nThe skill archive sha256 is 50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "skill",
+  "license": "MIT",
+  "name": "tidy-links",
+  "packages": {
+    "claudeAiUpload": {
+      "bytes": 536,
+      "sha256": "ef2c76c96444790b7bc19c828575cea79031438ad81481b1c839e3e00d5a7128",
+      "url": "https://example.com/.agent-marketplace/dist/skills/tidy-links/1.2.0/tidy-links.claude-ai.zip"
+    },
+    "skillArchive": {
+      "bytes": 514,
+      "sha256": "50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+      "url": "https://example.com/.well-known/agent-skills/tidy-links/1.2.0/tidy-links.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/relay/skills/tidy-links/",
+  "plugin": "relay",
+  "specVersion": "0.1.0-draft",
+  "version": "1.2.0"
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Example Works"
+  },
+  "category": "reading",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": [
+      "release-notes"
+    ]
+  },
+  "description": "Adds a table of contents that follows the reader down a long page.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/compass.json",
+  "files": [
+    {
+      "bytes": 200,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "3e69742c9aa23446125b6ac5a3921aab78337c8f4e381255b8dcc94bda5de1fe"
+    },
+    {
+      "bytes": 233,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "df2f37fdcd5272f8f26b0f3bb4e84f4cfcfc557a4645c5b43f55ec5e928dabd4"
+    },
+    {
+      "bytes": 394,
+      "mode": "0644",
+      "path": "skills/release-notes/SKILL.md",
+      "sha256": "cee8b72def413de376ecb0e3f033b9c9645f6b3c98350c21d3c755b1e5fedc71"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install compass@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+        "text": "Install the \"compass\" plugin, version 3.0.1, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install compass@example-market-pages\nThe plugin archive sha256 is 5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "compass",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 1205,
+      "sha256": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/compass/3.0.1/compass.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/compass/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "navigation"
+  ],
+  "version": "3.0.1"
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Ben Ito"
+  },
+  "category": "publishing",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": [
+      "alt-text"
+    ]
+  },
+  "description": "Writes the date a page last changed from its history.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/stamp.json",
+  "files": [
+    {
+      "bytes": 179,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "8f9a11a2516b2b08b3408525d6610688c03fb71cb2e7b81e7d2e4e73572d9793"
+    },
+    {
+      "bytes": 218,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "158633afcf20f87f22506d275c92608f87364db351b067bc00af34ac04128702"
+    },
+    {
+      "bytes": 397,
+      "mode": "0644",
+      "path": "skills/alt-text/SKILL.md",
+      "sha256": "ebdf40bc1e4e206a851b87a77e3cb27a4fbf708fea1de52ecd0fdb4106dcf9af"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install stamp@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+        "text": "Install the \"stamp\" plugin, version 0.9.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install stamp@example-market-pages\nThe plugin archive sha256 is c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "stamp",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 1162,
+      "sha256": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/stamp/0.9.0/stamp.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/stamp/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "dates"
+  ],
+  "version": "0.9.0"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Ada Kim"
+  },
+  "category": "reading",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": []
+  },
+  "description": "Counts the reading time of a page and shows it under the title.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/gauge.json",
+  "files": [
+    {
+      "bytes": 189,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "9120c79ad7b016f922eea6bc8de63942ec83de3522c84c6734af9e9b391596c4"
+    },
+    {
+      "bytes": 228,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "f464004eb351dd522d713a4e93d9d4773419b1d34b2e8e747aa46fd25f94d7e2"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install gauge@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+        "text": "Install the \"gauge\" plugin, version 1.0.3, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install gauge@example-market-pages\nThe plugin archive sha256 is 5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "gauge",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 661,
+      "sha256": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/gauge/1.0.3/gauge.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/gauge/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "reading-time"
+  ],
+  "version": "1.0.3"
+}

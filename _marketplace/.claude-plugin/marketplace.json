@@ -1,0 +1,66 @@
+{
+  "name": "example-market",
+  "owner": {
+    "name": "Example Market",
+    "url": "https://example.com"
+  },
+  "metadata": {
+    "description": "Example plugins and skills for static websites, packaged to Static Agent Marketplace 0.1.0-draft."
+  },
+  "plugins": [
+    {
+      "name": "compass",
+      "source": "./plugins/compass",
+      "description": "Adds a table of contents that follows the reader down a long page.",
+      "version": "3.0.1",
+      "license": "MIT",
+      "category": "reading",
+      "tags": ["navigation"]
+    },
+    {
+      "name": "gauge",
+      "source": "./plugins/gauge",
+      "description": "Counts the reading time of a page and shows it under the title.",
+      "version": "1.0.3",
+      "license": "MIT",
+      "category": "reading",
+      "tags": ["reading-time"]
+    },
+    {
+      "name": "lantern",
+      "source": "./plugins/lantern",
+      "description": "Highlights the section a reader came to from a search result.",
+      "version": "2.1.0",
+      "license": "MIT",
+      "category": "reading",
+      "tags": ["search", "navigation"]
+    },
+    {
+      "name": "ledger",
+      "source": "./plugins/ledger",
+      "description": "Keeps a changelog page from the release notes in your repository.",
+      "version": "1.4.2",
+      "license": "MIT",
+      "category": "publishing",
+      "tags": ["changelog", "releases"]
+    },
+    {
+      "name": "relay",
+      "source": "./plugins/relay",
+      "description": "Sends a new post to a feed reader and a newsletter at once.",
+      "version": "1.2.0",
+      "license": "MIT",
+      "category": "sharing",
+      "tags": ["feeds", "email"]
+    },
+    {
+      "name": "stamp",
+      "source": "./plugins/stamp",
+      "description": "Writes the date a page last changed from its history.",
+      "version": "0.9.0",
+      "license": "MIT",
+      "category": "publishing",
+      "tags": ["dates"]
+    }
+  ]
+}

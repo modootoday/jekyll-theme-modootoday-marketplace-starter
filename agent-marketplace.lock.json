@@ -1,0 +1,90 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/lock.schema.json",
+  "releases": [
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/compass/3.0.1/compass.zip": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d"
+      },
+      "kind": "plugin",
+      "name": "compass",
+      "version": "3.0.1"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/gauge/1.0.3/gauge.zip": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427"
+      },
+      "kind": "plugin",
+      "name": "gauge",
+      "version": "1.0.3"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/lantern/2.1.0/lantern.zip": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df"
+      },
+      "kind": "plugin",
+      "name": "lantern",
+      "version": "2.1.0"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/ledger/1.4.2/ledger.zip": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639"
+      },
+      "kind": "plugin",
+      "name": "ledger",
+      "version": "1.4.2"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/relay/1.2.0/relay.zip": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74"
+      },
+      "kind": "plugin",
+      "name": "relay",
+      "version": "1.2.0"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/plugins/stamp/0.9.0/stamp.zip": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877"
+      },
+      "kind": "plugin",
+      "name": "stamp",
+      "version": "0.9.0"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/skills/alt-text/0.9.0/alt-text.claude-ai.zip": "0fab0108a1ed56e4e968ba01b392fb83ee7c2921b4c2b7cc7645972641e5966e",
+        ".well-known/agent-skills/alt-text/0.9.0/alt-text.zip": "f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4"
+      },
+      "kind": "skill",
+      "name": "alt-text",
+      "version": "0.9.0"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/skills/plain-words/1.4.2/plain-words.claude-ai.zip": "b7dc4c675d7bbd2a9706e2c17c71b4483464319e53fcc03d91ed62ef357c2be4",
+        ".well-known/agent-skills/plain-words/1.4.2/plain-words.zip": "ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768"
+      },
+      "kind": "skill",
+      "name": "plain-words",
+      "version": "1.4.2"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/skills/release-notes/3.0.1/release-notes.claude-ai.zip": "5e4161ebc54d0f7e895c5d7c8c5255caf97fb5cdb198a9fd43829aa520827b00",
+        ".well-known/agent-skills/release-notes/3.0.1/release-notes.zip": "78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba"
+      },
+      "kind": "skill",
+      "name": "release-notes",
+      "version": "3.0.1"
+    },
+    {
+      "archives": {
+        ".agent-marketplace/dist/skills/tidy-links/1.2.0/tidy-links.claude-ai.zip": "ef2c76c96444790b7bc19c828575cea79031438ad81481b1c839e3e00d5a7128",
+        ".well-known/agent-skills/tidy-links/1.2.0/tidy-links.zip": "50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a"
+      },
+      "kind": "skill",
+      "name": "tidy-links",
+      "version": "1.2.0"
+    }
+  ],
+  "specVersion": "0.1.0-draft"
+}

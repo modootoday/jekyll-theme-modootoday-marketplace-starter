@@ -1,0 +1,123 @@
+{
+  "metadata": {
+    "description": "Example plugins and skills for static websites, packaged to Static Agent Marketplace 0.1.0-draft."
+  },
+  "name": "example-market-pages",
+  "owner": {
+    "name": "Example Market",
+    "url": "https://example.com"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Example Works"
+      },
+      "category": "reading",
+      "description": "Adds a table of contents that follows the reader down a long page.",
+      "license": "MIT",
+      "name": "compass",
+      "source": {
+        "sha256": "5ab5de498f69bee42afd5e9b06fdfc725ac0b88557a17cf6176c1b3ce8e9e31d",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/compass/3.0.1/compass.zip"
+      },
+      "tags": [
+        "navigation"
+      ],
+      "version": "3.0.1"
+    },
+    {
+      "author": {
+        "name": "Ada Kim"
+      },
+      "category": "reading",
+      "description": "Counts the reading time of a page and shows it under the title.",
+      "license": "MIT",
+      "name": "gauge",
+      "source": {
+        "sha256": "5a242d82f763edffb74816164457114717fbe7f70389641c6c98c94ad440b427",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/gauge/1.0.3/gauge.zip"
+      },
+      "tags": [
+        "reading-time"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "author": {
+        "name": "Example Works"
+      },
+      "category": "reading",
+      "description": "Highlights the section a reader came to from a search result.",
+      "license": "MIT",
+      "name": "lantern",
+      "source": {
+        "sha256": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/lantern/2.1.0/lantern.zip"
+      },
+      "tags": [
+        "search",
+        "navigation"
+      ],
+      "version": "2.1.0"
+    },
+    {
+      "author": {
+        "name": "Ada Kim"
+      },
+      "category": "publishing",
+      "description": "Keeps a changelog page from the release notes in your repository.",
+      "license": "MIT",
+      "name": "ledger",
+      "source": {
+        "sha256": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/ledger/1.4.2/ledger.zip"
+      },
+      "tags": [
+        "changelog",
+        "releases"
+      ],
+      "version": "1.4.2"
+    },
+    {
+      "author": {
+        "name": "Northwind Labs"
+      },
+      "category": "sharing",
+      "description": "Sends a new post to a feed reader and a newsletter at once.",
+      "license": "MIT",
+      "name": "relay",
+      "source": {
+        "sha256": "7be9e188007cc7d9ff63c9c64e7b3995dc59e3f640fa65def49a4e462ebc7b74",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/relay/1.2.0/relay.zip"
+      },
+      "tags": [
+        "feeds",
+        "email"
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "author": {
+        "name": "Ben Ito"
+      },
+      "category": "publishing",
+      "description": "Writes the date a page last changed from its history.",
+      "license": "MIT",
+      "name": "stamp",
+      "source": {
+        "sha256": "c6cc221e7097f441214407aa899bb8cee0ddd45235789d421bb24bdee9031877",
+        "source": "archive",
+        "url": "https://example.com/.agent-marketplace/dist/plugins/stamp/0.9.0/stamp.zip"
+      },
+      "tags": [
+        "dates"
+      ],
+      "version": "0.9.0"
+    }
+  ]
+}

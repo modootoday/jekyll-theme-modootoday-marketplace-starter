@@ -1,0 +1,9 @@
+{
+  "name": "ledger",
+  "version": "1.4.2",
+  "description": "Keeps a changelog page from the release notes in your repository.",
+  "license": "MIT",
+  "author": {
+    "name": "Ada Kim"
+  }
+}
