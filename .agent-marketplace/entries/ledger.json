@@ -1,0 +1,76 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Ada Kim"
+  },
+  "category": "publishing",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": [
+      "plain-words"
+    ]
+  },
+  "description": "Keeps a changelog page from the release notes in your repository.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/ledger.json",
+  "files": [
+    {
+      "bytes": 192,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "0fa2ca8dc82152f6f15cb9325a0e49d076a147b47d09408c31c4beceba10b182"
+    },
+    {
+      "bytes": 231,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "216601de05a537bf5274ef0267d8fcd2f4f1ef8b157ec2f8585cf2aed1f6417d"
+    },
+    {
+      "bytes": 382,
+      "mode": "0644",
+      "path": "skills/plain-words/SKILL.md",
+      "sha256": "dd8d9a9c2d4a169e9d7d285dd2f2e6b1df41a5116e1eaeac18a3e01d798b5f9c"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install ledger@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+        "text": "Install the \"ledger\" plugin, version 1.4.2, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install ledger@example-market-pages\nThe plugin archive sha256 is aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "ledger",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 1179,
+      "sha256": "aad17db5a2f09b2a3c4d712d290506b99e5cb73798bada6692b8f902cb22c639",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/ledger/1.4.2/ledger.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/ledger/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "changelog",
+    "releases"
+  ],
+  "version": "1.4.2"
+}

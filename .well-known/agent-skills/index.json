@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "description": "Lists every picture without a text alternative and drafts one.",
+      "digest": "sha256:f139c993ea06c93c831a43a3e25b5d7f8d2cb0584794d5221908142e18e3ddf4",
+      "name": "alt-text",
+      "type": "archive",
+      "url": "https://example.com/.well-known/agent-skills/alt-text/0.9.0/alt-text.zip"
+    },
+    {
+      "description": "Marks long sentences and rare words and offers a shorter way to say them.",
+      "digest": "sha256:ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+      "name": "plain-words",
+      "type": "archive",
+      "url": "https://example.com/.well-known/agent-skills/plain-words/1.4.2/plain-words.zip"
+    },
+    {
+      "description": "Turns merged changes into release notes a reader can follow.",
+      "digest": "sha256:78a8be37990c8354fb9a36327efe53ca049146cfae5dd80300e46a839ee857ba",
+      "name": "release-notes",
+      "type": "archive",
+      "url": "https://example.com/.well-known/agent-skills/release-notes/3.0.1/release-notes.zip"
+    },
+    {
+      "description": "Finds links that point nowhere and suggests where they should go.",
+      "digest": "sha256:50fa88554cf947d18fe29c99797ceefd2186671a6d28e6f71b20360e26fe4b1a",
+      "name": "tidy-links",
+      "type": "archive",
+      "url": "https://example.com/.well-known/agent-skills/tidy-links/1.2.0/tidy-links.zip"
+    }
+  ]
+}

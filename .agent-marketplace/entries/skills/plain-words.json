@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "description": "Marks long sentences and rare words and offers a shorter way to say them.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/skills/plain-words.json",
+  "files": [
+    {
+      "bytes": 382,
+      "mode": "0644",
+      "path": "SKILL.md",
+      "sha256": "dd8d9a9c2d4a169e9d7d285dd2f2e6b1df41a5116e1eaeac18a3e01d798b5f9c"
+    }
+  ],
+  "install": {
+    "prompts": {
+      "agent-skills": {
+        "commands": [
+          "npx skills add https://example.com"
+        ],
+        "host": "agent-skills",
+        "requiresApproval": false,
+        "sha256": "ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+        "text": "Install the \"plain-words\" skill, version 1.4.2, with the skills CLI.\n1. Run: npx skills add https://example.com\n2. When it lists the skills on that site, select only \"plain-words\".\nThe skill archive sha256 is ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768. Stop if the CLI reports a digest mismatch.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "skill",
+  "license": "MIT",
+  "name": "plain-words",
+  "packages": {
+    "claudeAiUpload": {
+      "bytes": 520,
+      "sha256": "b7dc4c675d7bbd2a9706e2c17c71b4483464319e53fcc03d91ed62ef357c2be4",
+      "url": "https://example.com/.agent-marketplace/dist/skills/plain-words/1.4.2/plain-words.claude-ai.zip"
+    },
+    "skillArchive": {
+      "bytes": 496,
+      "sha256": "ed28ce7115c86425a9d3f07fe1117922529f058f43ee099650c09b7527b74768",
+      "url": "https://example.com/.well-known/agent-skills/plain-words/1.4.2/plain-words.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/ledger/skills/plain-words/",
+  "plugin": "ledger",
+  "specVersion": "0.1.0-draft",
+  "version": "1.4.2"
+}

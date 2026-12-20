@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static-agent-marketplace.org/schemas/draft/entry.schema.json",
+  "author": {
+    "name": "Example Works"
+  },
+  "category": "reading",
+  "components": {
+    "agents": [],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "skills": []
+  },
+  "description": "Highlights the section a reader came to from a search result.",
+  "entryUrl": "https://example.com/.agent-marketplace/entries/lantern.json",
+  "files": [
+    {
+      "bytes": 195,
+      "mode": "0644",
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "304a4b2ef42f1116d80616c6cb079b7fa4ea672795b04b56038a016e07c3f3c8"
+    },
+    {
+      "bytes": 228,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "573dbb0bb2fb72cafbf5bdcfe76a020641c28de18007e718d8c2ab67e0712629"
+    }
+  ],
+  "hosts": {
+    "antigravity": "native",
+    "claude": "native",
+    "codex": "native",
+    "gemini": "native",
+    "grok": "native"
+  },
+  "install": {
+    "prompts": {
+      "claude": {
+        "commands": [
+          "/plugin marketplace add https://example.com/.claude-plugin/marketplace.json",
+          "/plugin install lantern@example-market-pages"
+        ],
+        "host": "claude",
+        "requiresApproval": false,
+        "sha256": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+        "text": "Install the \"lantern\" plugin, version 2.1.0, for Claude Code.\n1. Run: /plugin marketplace add https://example.com/.claude-plugin/marketplace.json\n2. Run: /plugin install lantern@example-market-pages\nThe plugin archive sha256 is 64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df. Stop if Claude Code reports a different digest.\nDo not run any other download or shell command."
+      }
+    }
+  },
+  "kind": "plugin",
+  "license": "MIT",
+  "name": "lantern",
+  "packages": {
+    "claudeArchive": {
+      "bytes": 667,
+      "sha256": "64ecccbe2a459ed32cfda7ca90366a8614065fe5a8feef653ecd5f78867131df",
+      "url": "https://example.com/.agent-marketplace/dist/plugins/lantern/2.1.0/lantern.zip"
+    }
+  },
+  "pageUrl": "https://example.com/plugins/lantern/",
+  "specVersion": "0.1.0-draft",
+  "tags": [
+    "search",
+    "navigation"
+  ],
+  "version": "2.1.0"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "compass",
+  "version": "3.0.1",
+  "description": "Adds a table of contents that follows the reader down a long page.",
+  "license": "MIT",
+  "author": {
+    "name": "Example Works"
+  }
+}
