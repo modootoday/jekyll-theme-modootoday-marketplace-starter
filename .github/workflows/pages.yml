@@ -78,6 +78,8 @@ jobs:
         run: |
           gem install jekyll-theme-modootoday -v "$(sed -n 's/^remote_theme: .*@v\([0-9.]*\)$/\1/p' _config.yml)" --no-document
           modootoday-check . _site --twins --byte-exact=api
+      - name: Check marketplace artifacts
+        run: modootoday-marketplace . --check
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:

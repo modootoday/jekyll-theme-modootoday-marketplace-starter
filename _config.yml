@@ -1,8 +1,8 @@
 title: Example Market
 description: A neutral example marketplace for jekyll-theme-modootoday, with plugins and skills to browse, publishers and a policy.
 lang: en
-remote_theme: modootoday/jekyll-theme-modootoday@v1.14.0
-plugins: [jekyll-remote-theme, jekyll-sitemap]
+remote_theme: modootoday/jekyll-theme-modootoday@v1.15.0
+plugins: [jekyll-remote-theme]
 markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
@@ -17,26 +17,17 @@ modootoday:
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Market, a marketplace of plugins and skills", width: 1200, height: 630}
   csp: strict
+  webmcp: true
   # Static Agent Marketplace 0.1.0-draft (run: modootoday-marketplace . --write).
   # Replace site_url with your custom-domain https:// origin before publishing.
   marketplace:
     source: marketplace
     input: _marketplace
     site_url: https://example.com
-  # One page per record of _data/plugins.json and _data/skills.json, written by: modootoday-stubs . --records --write
+  # One page per record of _data/agent_marketplace.json, written by: modootoday-stubs . --records --write
   records:
-    plugins: {title: name, description: summary, facts: [category, publisher, version, tags], body: readme}
-    skills: {title: name, description: summary, facts: [category, publisher, tags], body: readme}
+    plugins: {data: agent_marketplace, list: plugins, description: description, facts: [category, author, version, license, tags]}
+    skills: {data: agent_marketplace, list: skills, description: description, facts: [plugin, version, license]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
   - {scope: {path: "plugins"}, values: {schema: {type: SoftwareApplication}, app_category: DeveloperApplication, price: 0, currency: USD}}
-  - {scope: {path: "plugins/compass.md"}, values: {marketplace_plugin: compass}}
-  - {scope: {path: "plugins/gauge.md"}, values: {marketplace_plugin: gauge}}
-  - {scope: {path: "plugins/lantern.md"}, values: {marketplace_plugin: lantern}}
-  - {scope: {path: "plugins/ledger.md"}, values: {marketplace_plugin: ledger}}
-  - {scope: {path: "plugins/relay.md"}, values: {marketplace_plugin: relay}}
-  - {scope: {path: "plugins/stamp.md"}, values: {marketplace_plugin: stamp}}
-  - {scope: {path: "skills/alt-text.md"}, values: {marketplace_skill: alt-text}}
-  - {scope: {path: "skills/plain-words.md"}, values: {marketplace_skill: plain-words}}
-  - {scope: {path: "skills/release-notes.md"}, values: {marketplace_skill: release-notes}}
-  - {scope: {path: "skills/tidy-links.md"}, values: {marketplace_skill: tidy-links}}
