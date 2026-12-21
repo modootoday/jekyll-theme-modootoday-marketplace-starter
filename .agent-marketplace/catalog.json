@@ -11,7 +11,7 @@
   "external": [],
   "generator": {
     "name": "jekyll-theme-modootoday",
-    "version": "1.15.0"
+    "version": "1.16.0"
   },
   "marketplace": {
     "description": "Example plugins and skills for static websites, packaged to Static Agent Marketplace 0.1.0-draft.",
