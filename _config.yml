@@ -1,7 +1,7 @@
 title: Example Market
 description: A neutral example marketplace for jekyll-theme-modootoday, with plugins and skills to browse, publishers and a policy.
 lang: en
-remote_theme: modootoday/jekyll-theme-modootoday@v1.18.0
+remote_theme: modootoday/jekyll-theme-modootoday@v1.19.0
 plugins: [jekyll-remote-theme]
 markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
