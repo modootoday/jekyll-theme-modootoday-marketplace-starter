@@ -18,6 +18,7 @@ modootoday:
   og_image: {path: /assets/images/og.webp, alt: "Example Market, a marketplace of plugins and skills", width: 1200, height: 630}
   csp: strict
   webmcp: true
+  schema: {strict: true}
   # Static Agent Marketplace 0.1.0-draft (run: modootoday-marketplace . --write).
   # Replace site_url with your custom-domain https:// origin before publishing.
   marketplace:
