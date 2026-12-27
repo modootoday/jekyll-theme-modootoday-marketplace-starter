@@ -38,7 +38,7 @@ bundle exec jekyll serve
 | `schema.strict` | `on` |
 | `search` | `builtin` |
 | `pwa` | `off` |
-| `print` | `off` |
+| `print` | `on` |
 | `feeds` | `auto` |
 | `.well-known` | `included` |
 | `languages` | `en` |

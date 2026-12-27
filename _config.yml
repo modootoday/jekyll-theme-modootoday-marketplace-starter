@@ -19,6 +19,11 @@ modootoday:
   csp: strict
   webmcp: true
   schema: {strict: true}
+  search: {palette: true}
+  print: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
   # Static Agent Marketplace 0.1.0-draft (run: modootoday-marketplace . --write).
   # Replace site_url with your custom-domain https:// origin before publishing.
   marketplace:
