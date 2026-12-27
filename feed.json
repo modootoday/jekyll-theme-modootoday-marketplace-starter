@@ -1,0 +1,6 @@
+---
+layout: json-feed
+permalink: /feed.json
+lang: en
+limit: 20
+---
