@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "uri": "ui://marketplace/catalog-preview",
+      "name": "Catalog Preview",
+      "description": "Read-only preview panel for plugins and skills in Example Market.",
+      "mimeType": "text/html;profile=mcp-app",
+      "tool": "search_docs",
+      "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Catalog Preview</title></head><body><h1>Catalog Preview</h1><p>Browse verified plugins and skills from the static marketplace index.</p></body></html>"
+    }
+  ]
+}
