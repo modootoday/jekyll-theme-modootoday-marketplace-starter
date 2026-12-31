@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="marketplace-hero" shape-rendering="geometricPrecision">
+  <title id="marketplace-hero">Example Market catalog showing verified plugin and skill cards backed by catalog.json</title>
+  <rect x="1" y="1" width="958" height="538" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="42" y="34" width="224" height="28" rx="14" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1"/>
+  <text x="154" y="53" text-anchor="middle" fill="#0369a1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.06em">PLUGINS &amp; AGENT SKILLS</text>
+  <text x="918" y="53" text-anchor="end" fill="#64748b" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12">/.agent-marketplace/catalog.json</text>
+
+  <rect x="42" y="88" width="276" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="66" y="112" width="42" height="42" rx="10" fill="#dbeafe"/>
+  <text x="87" y="139" text-anchor="middle" fill="#1d4ed8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" font-weight="700">PL</text>
+  <rect x="218" y="118" width="76" height="24" rx="12" fill="#dcfce7"/>
+  <text x="256" y="134" text-anchor="middle" fill="#166534" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="700">SHA-256</text>
+  <text x="66" y="186" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Link Checker</text>
+  <text x="66" y="212" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Verify internal routes and</text>
+  <text x="66" y="232" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">anchors on every build.</text>
+
+  <rect x="342" y="88" width="276" height="176" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+  <rect x="366" y="112" width="42" height="42" rx="10" fill="#eef2ff"/>
+  <text x="387" y="139" text-anchor="middle" fill="#4338ca" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" font-weight="700">SK</text>
+  <rect x="518" y="118" width="76" height="24" rx="12" fill="#dcfce7"/>
+  <text x="556" y="134" text-anchor="middle" fill="#166534" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="700">SHA-256</text>
+  <text x="366" y="186" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Release Notes Skill</text>
+  <text x="366" y="212" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Draft clean changelogs from</text>
+  <text x="366" y="232" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">conventional commits.</text>
+
+  <rect x="642" y="88" width="276" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="666" y="112" width="42" height="42" rx="10" fill="#e0f2fe"/>
+  <text x="687" y="139" text-anchor="middle" fill="#0369a1" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" font-weight="700">PL</text>
+  <rect x="818" y="118" width="76" height="24" rx="12" fill="#dcfce7"/>
+  <text x="856" y="134" text-anchor="middle" fill="#166534" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="700">SHA-256</text>
+  <text x="666" y="186" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Search Indexer</text>
+  <text x="666" y="212" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Compact static vectors for</text>
+  <text x="666" y="232" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">instant client search.</text>
+
+  <rect x="42" y="294" width="876" height="208" rx="14" fill="#0f172a"/>
+  <text x="72" y="334" fill="#38bdf8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12.5" font-weight="700">STATIC AGENT MARKETPLACE 0.2.0</text>
+  <text x="888" y="334" text-anchor="end" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12">deterministic archives</text>
+  <rect x="72" y="356" width="816" height="114" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="96" y="388" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5">{ "publisher": "example-lab", "version": "1.2.0", "digest": "sha256:..." }</text>
+  <text x="96" y="420" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13">1. Browse by category   ·   2. Inspect checksum &amp; page   ·   3. Add in one step</text>
+  <text x="96" y="448" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12.5">Machine-readable index verified by modootoday-marketplace --check</text>
+</svg>
