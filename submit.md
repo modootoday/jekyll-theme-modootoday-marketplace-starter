@@ -16,7 +16,7 @@ Anyone can list a plugin or a skill on Example Market. A listing is one self-con
 
 1. Prepare a public repository with an open-source license, a concise `README.md`, and a semantic version tag (`MAJOR.MINOR.PATCH`).
 2. Add the plugin or skill manifest under `_marketplace/` following the directory structure in the [publishing guide](/publishing/).
-3. Run `modootoday-marketplace . --write` to package deterministic zip archives, refresh `SHA256SUMS`, update `agent-marketplace.lock.json`, and regenerate `_data/agent_marketplace.json`.
+3. Run `modootoday-marketplace . --write` to package deterministic zip archives, refresh `SHA256SUMS`, and regenerate `_data/agent_marketplace.json`.
 4. Verify the generated artifacts with `modootoday-marketplace . --check` and confirm the listing pages pass `modootoday-check`.
 5. Open a pull request describing what the plugin or skill does and which category fits best. A reviewer checks it against the [listing policy](/policy/) within seven days.
 

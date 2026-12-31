@@ -8,6 +8,11 @@ hero:
   actions:
     - {label: Browse plugins, url: /plugins/}
     - {label: Browse skills, url: /skills/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Market catalog showing verified plugin and skill cards backed by catalog.json"
+    width: 960
+    height: 540
 ---
 ## How it works
 
